@@ -16,6 +16,7 @@ karşılaştırması adımlarını içerir.
 - `musteri_ayrilma_tahmini.py`: Tüm veri ön işleme, modelleme ve değerlendirme akışı
 - `requirements.txt`: Gerekli Python kütüphaneleri
 - `README.md`: Proje açıklaması ve sonuç özeti
+- `musteri_churn_verisi.csv`: 400 satırlık sentetik müşteri veri seti
 
 ## Kurulum ve Çalıştırma
 
